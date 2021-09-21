@@ -1,25 +1,25 @@
 Welcome to the BESdata wiki!
 
 # Janus
-* read_project (Project)
-* read_monitoring_location ([Monitoring Location](https://github.com/jasonelaw/BESdata/wiki/Monitoring-Location-Object))
-* read_sample (Event + Sample)
-* read_chemistry
-* read_flow (Flow)
+Janus is the name of the system that stores analytical chemistry data and temporary flow monitoring data collected by the Field Operations team. The resources available from Janus include:
+* `monitoring_projects` (Project)
+* `monitoring_locations` returns one or more ([Monitoring Location](https://github.com/jasonelaw/BESdata/wiki/Monitoring-Location-Object)) resources
+* `samples` returns one (Event + Sample)
+* `field_visit` returns an [e
+* `analyses` (Analysis)
+* `timeseries` (Time series)
 
 # Neptune
-* read_monitoring_location (Monitoring Location)
-* read_rain (Time Series)
-* read_flow (Time Series)
+Neptune is the name of the data system that stores data from our collection system and rain gauge network collected by the DANS team. The functions available for interacting with Neputne include:
+* `monitoring_locations` returns one or more ([Monitoring Location](https://github.com/jasonelaw/BESdata/wiki/Monitoring-Location-Object)) objects.
+* `timeseries` returns one or more *Time Series* objects.
 
 # Watershed
-* read_fishsurvey (Event/Survey) 
-* read_fish (Biological Occurrence)
-* read_birdsurvey (Event/Survey)
-* read_bird (Biological Occurrence)
+* `surveys` (Event) 
+* `occurrences` (Biological Occurrence)
 
 # Aquarius
-* read_monitoring_location (Monitoring Location)
-* read_field_visit (Event/Survey)
-* read_timeseries (Time Series)
+* `monitoring_locations` ([Monitoring Location](https://github.com/jasonelaw/BESdata/wiki/Monitoring-Location-Object))
+* `field_visit` (Event)
+* `timeseries` (Time Series)
 
