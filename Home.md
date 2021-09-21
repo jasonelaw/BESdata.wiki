@@ -2,7 +2,7 @@ Welcome to the BESdata wiki!
 
 # Janus
 * read_project (Project)
-* read_monitoring_location (Monitoring Location)
+* read_monitoring_location ([Monitoring Location](https://github.com/jasonelaw/BESdata/wiki/Monitoring-Location-Object))
 * read_sample (Event + Sample)
 * read_chemistry
 * read_flow (Flow)
