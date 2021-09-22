@@ -3,9 +3,9 @@ A Monitoring Location is an artefact of an observational process. They are used 
 Attributes:
 | Name | Identifier | Description |
 |---|---|---|
-| _Location Identifier_ | (`location_code`) | A string that uniquely identifies a Monitoring Location 
-| _Location Type_ | (`location_type`) | The type of feature that the Monitoring Location samples
-| Location Name | (`location_name`) | A human readable name used to refer to the Monitoring Location
-| Location Description | (`location_description`) | A text description of the Monitoring Location. It may describe the establishment, location, or other details of use to a data user or monitoring program staff.
-| X | (`x`) | A horizontal axis coordinate for the Monitoring Location
-| Y | (`y`) | A vertical axis coordinate for the Monitoring Location 
+| Location Identifier | `location_code` | A string that uniquely identifies a Monitoring Location 
+| Location Type | `location_type` | The type of feature that the Monitoring Location samples
+| Location Name | `location_name` | A human readable name used to refer to the Monitoring Location
+| Location Description | `location_description` | A text description of the Monitoring Location. It may describe the establishment, location, or other details of use to a data user or monitoring program staff.
+| X | `x` | A horizontal axis coordinate for the Monitoring Location
+| Y | `y` | A vertical axis coordinate for the Monitoring Location 
