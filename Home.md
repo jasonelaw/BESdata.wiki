@@ -2,10 +2,10 @@ Welcome to the BESdata wiki! The BESdata R package gives users at the City of Po
 
 # Data Sources
 BESdata data sources are used by establishing a connection to a BES data system and using the API to extract resources. The BESdata package allows access to the Janus, Aquarius, Neptune, and Watershed data systems via these functions:
-* [[janus()|Home#Janus]] connections are established via 
-* [[aquarius()|Home#Aquarius]] 
-* [[neptune()|Home#Neptune]]
-* [[watershed()|Home#Neptune]]
+* `janus()`
+* `aquarius()`    
+* `neptune()`          
+* `watershed()`        
 
 # API
 The BESdata API has the following core functions which accept a connection object and allow filtering by any attribute of the object:
