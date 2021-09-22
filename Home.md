@@ -20,8 +20,8 @@ The BESdata package allows access to data resources from these BES sources:
 # Janus
 Janus is the name of the system that stores analytical chemistry data and temporary flow monitoring data collected by the Field Operations team. The resources available from Janus include:
 * `monitoring_projects` (Project)
-* `monitoring_locations` returns one or more [Monitoring Location](https://github.com/jasonelaw/BESdata/wiki/Monitoring-Location-Object) objects.
-* `samples` returns one or more [Sample](https://github.com/jasonelaw/BESdata/wiki/Sample) objects
+* `monitoring_locations` returns one or more [[Monitoring Location|Monitoring-Location-Object]] objects.
+* `samples` returns one or more [[Sample|Sample]] objects
 * `field_visit` returns one or more [Event](https://github.com/jasonelaw/BESdata/wiki/Event) objects
 * `analyses` returns one or more [Analysis](https://github.com/jasonelaw/BESdata/wiki/Analysis) objects
 * `timeseries` returns one or more [Time Series](https://github.com/jasonelaw/BESdata/wiki/Time-Series) objects
