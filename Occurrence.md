@@ -6,9 +6,10 @@ Attributes
 | Event Identifier | event_id | |
 | Start Time | start_time | |
 | End Time | end_time | |
-| Taxon | taxon | |
 | Organism Count | count | |
 | Organism Quantity | quantity | An alternative amount for quantity of organisms (CFU, % cover, stem count, etc) |
 | Quantity Type | quantity_type | The type of the Organism Quantity |
 | Life Stage | life_stage | |
-| behavior | behavior | |
+| Behavior | behavior | |
+| Taxon | taxon | |
+| Identified By | identfied_by | |
