@@ -11,7 +11,7 @@ Welcome to the BESdata wiki! The BESdata R package gives users at the City of Po
 
 # Data Sources
 The BESdata package allows access to data resources from these BES sources:
-* [[Janus|Janus]]
+* [[Janus|Home#Janus]]
 * Aquarius
 * Neptune
 * Watershed
