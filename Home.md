@@ -17,7 +17,7 @@ The BESdata package allows access to data resources from these BES sources:
 * Watershed
 
 # Resources by Data Source
-# Janus
+## Janus
 Janus is the name of the system that stores analytical chemistry data and temporary flow monitoring data collected by the Field Operations team. The resources available from Janus include:
 * `monitoring_projects` (Project)
 * `monitoring_locations` returns one or more [[Monitoring Location|Monitoring-Location-Object]] objects.
@@ -25,16 +25,17 @@ Janus is the name of the system that stores analytical chemistry data and tempor
 * `events` returns one or more [[Event|Event]] objects
 * `analyses` returns one or more [[Analysis|Analysis]] objects
 * `timeseries` returns one or more [[Time Series|Time-Series]] objects
-# Neptune
+
+## Neptune
 Neptune is the name of the data system that stores data from our collection system and rain gauge network collected by the DANS team. The functions available for interacting with Neptune include:
 * `monitoring_locations` returns one or more [[Monitoring Location|Monitoring-Location-Object]] objects.
 * `timeseries` returns one or more [[Time Series|Time-Series]] objects
 
-# Watershed
+## Watershed
 * `events` returns one or more [[Event|Time-Series]] objects
 * `occurrences` returns one or more [[Occurrence|Occurrence]] objects
 
-# Aquarius
+## Aquarius
 * `monitoring_locations` [[Monitoring Location|Monitoring-Location-Object]]
 * `field_visit` (Event)
 * `timeseries` (Time Series)
