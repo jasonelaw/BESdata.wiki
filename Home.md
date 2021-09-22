@@ -1,13 +1,14 @@
 Welcome to the BESdata wiki! The BESdata R package gives users at the City of Portland's Bureau of Environmental Services access to environmental monitoring data resources distributed across several data systems. The BESdata API consists of functions that map to monitoring data resources available from these systems. Each function returns one or more objects, stored in a [tibble](https://tibble.tidyverse.org/), one object per row. Objects that represent the same resource are standardized so that they all have the same core set of attributes even though these systems rarely store the data with standard attributes.
 
 # API
-* `monitoring_project`
-* `monitoring_location`
-* `observation`
-* `timeseries`
-* `samples`
-* `analyses`
-* `events`
+* `monitoring_project(x, ...)`
+* `monitoring_location(x, ...)` returns one or more [[Monitoring Location|Monitoring-Location-Object]] objects
+* `samples` returns one or more [[Sample|Sample]] objects
+* `observation(x, ...)` 
+* `timeseries(x, ...)` returns one or more [[Timeseries|Timeseries]] objects
+* `samples(x, ...)`
+* `analyses(x, ...)`
+* `events(x, ...)`
 
 # Data Sources
 The BESdata package allows access to data resources from these BES sources:
@@ -18,7 +19,7 @@ The BESdata package allows access to data resources from these BES sources:
 
 # Resources by Data Source
 ## Janus
-Janus is the name of the system that stores analytical chemistry data and temporary flow monitoring data collected by the Field Operations team. The resources available from Janus include:
+Janus is the system that stores analytical chemistry data and temporary flow monitoring data collected by the Field Operations team. The resources available from Janus include:
 * `monitoring_projects` (Project)
 * `monitoring_locations` returns one or more [[Monitoring Location|Monitoring-Location-Object]] objects.
 * `samples` returns one or more [[Sample|Sample]] objects
