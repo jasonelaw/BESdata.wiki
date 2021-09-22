@@ -1,21 +1,25 @@
-Welcome to the BESdata wiki! The BESdata R package gives users at the City of Portland's Bureau of Environmental Services access to environmental monitoring data resources distributed across several data systems. The BESdata API consists of functions that map to monitoring data resources available from these systems. Each function returns one or more objects, stored in a [tibble](https://tibble.tidyverse.org/), one object per row. Objects that represent the same resource are standardized so that they all have the same core set of attributes even though these systems rarely store the data with standard attributes.
-
-# API
-The BESdata API has the following core functions 
-* `monitoring_project(x, ...)`
-* `monitoring_location(x, ...)` returns one or more [[Monitoring Location|Monitoring-Location-Object]] objects
-* `observation(x, ...)` 
-* `timeseries(x, ...)` returns one or more [[Timeseries|Timeseries]] objects
-* `samples(x, ...)` returns one or more [[Sample|Sample]] objects
-* `analyses(x, ...)` returns one or more [[Analysis|Analysis]] objects
-* `events(x, ...)` returns one or more [[Event|Event]] objectsns 
+Welcome to the BESdata wiki! The BESdata R package gives users at the City of Portland's Bureau of Environmental Services access to environmental monitoring data resources distributed across several data systems. The BESdata API consists of functions that map to objects available from these systems. Each function returns one or more objects, stored in a [tibble](https://tibble.tidyverse.org/), one object per row. Objects that represent the same resource are standardized so that they all have the same core set of attributes even though these systems rarely store the data with standard attributes.
 
 # Data Sources
-The BESdata package allows access to data resources from these BES sources:
-* [[Janus|Home#Janus]]
-* [[Aquarius|Home#Aquarius]] 
-* [[Neptune|Home#Neptune]]
-* [[Watershed|Home#Neptune]]
+BESdata data sources are used by establishing a connection to a BES data system and using the API to extract resources. The BESdata package allows access to the Janus, Aquarius, Neptune, and Watershed data systems via these functions:
+* [[`janus()`|Home#Janus]] connections are established via 
+* [[`aquarius()`|Home#Aquarius]] 
+* [[`neptune`|Home#Neptune]]
+* [[`watershed`|Home#Neptune]]
+
+# API
+The BESdata API has the following core functions which accept a connection object and allow filtering by any attribute of the object:
+* `monitoring_project(x, ...)` returns one or more [[Monitoring Projects|Project]].
+* `monitoring_location(x, ...)` returns one or more [[Monitoring Locations|Monitoring-Location-Object]].
+* `parameter(x, ...)` returns one or more [[Parameters|Parameter]].
+* `timeseries(x, ...)` returns one or more [[Timeseries|Timeseries]].
+* `samples(x, ...)` returns one or more [[Samples|Sample]].
+* `analyses(x, ...)` returns one or more [[Analyses|Analysis]].
+* `events(x, ...)` returns one or more [[Events|Event]]. 
+
+Each function returns a tibble
+
+
 
 # Resources by Data Source
 ## Janus
